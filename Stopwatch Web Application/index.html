@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pro Stopwatch</title>
+    <meta name="description" content="A professional, interactive stopwatch web application with lap tracking.">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Roboto+Mono:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Stopwatch</h1>
+        </header>
+        
+        <main class="stopwatch">
+            <div class="display">
+                <span id="minutes">00</span><span class="colon">:</span><span id="seconds">00</span><span class="dot">.</span><span id="milliseconds">00</span>
+            </div>
+            
+            <div class="controls">
+                <button id="start-btn" class="btn btn-primary">Start</button>
+                <button id="lap-btn" class="btn btn-secondary" disabled>Lap</button>
+                <button id="reset-btn" class="btn btn-danger" disabled>Reset</button>
+            </div>
+
+            <div class="laps-container">
+                <div class="laps-header">
+                    <span>Lap</span>
+                    <span>Lap Time</span>
+                    <span>Overall Time</span>
+                </div>
+                <ul id="laps-list">
+                    <!-- Laps will be injected here -->
+                </ul>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
